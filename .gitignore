@@ -1,0 +1,9 @@
+# campaign workspaces are per-run artifacts, never committed
+*-campaign/
+campaign-*/
+tables/
+*.pid
+*.log
+
+.DS_Store
+__pycache__/
